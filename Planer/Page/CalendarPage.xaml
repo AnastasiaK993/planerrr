@@ -1,0 +1,79 @@
+﻿<Page x:Class="Planer.Page.CalendarPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d"
+      d:DesignHeight="600" d:DesignWidth="900"
+      Title="CalendarPage" >
+    <Grid Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="160"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Row="0" Grid.Column="0" FontSize="32" FontWeight="SemiBold"
+                   Text="Календарь" VerticalAlignment="Center"/>
+
+        <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Horizontal"
+                    HorizontalAlignment="Center" >
+            <Button x:Name="PrevMonthBtn" Content="◀" Width="40" Height="30" Click="PrevMonth_Click"/>
+            <TextBlock x:Name="MonthTitle" FontSize="22" FontWeight="SemiBold"
+                       VerticalAlignment="Center" Margin="15,0"/>
+            <Button x:Name="NextMonthBtn" Content="▶" Width="40" Height="30" Click="NextMonth_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Grid.Column="0" Orientation="Horizontal"
+                    HorizontalAlignment="Center" >
+                <TextBlock Text="Цель:" VerticalAlignment="Center"/>
+                <ComboBox x:Name="TargetCombo" Width="150" 
+                      DisplayMemberPath="Text"/>
+
+                <TextBlock Text="Цвет:" VerticalAlignment="Center"/>
+                <ComboBox x:Name="ColorCombo" Width="110" Margin="5,0,10,0" SelectionChanged="ColorCombo_SelectionChanged">
+                <ComboBoxItem Content="Без цвета" Tag=""/>
+                <ComboBoxItem Content="Красный" Tag="#800000"/>
+                <ComboBoxItem Content="Оранжевый" Tag="#F4A460"/>
+                <ComboBoxItem Content="Жёлтый" Tag="#E6E15C"/>
+                <ComboBoxItem Content="Зелёный" Tag="#6B8E23"/>
+                <ComboBoxItem Content="Голубой" Tag="#008B8B"/>
+                <ComboBoxItem Content="Фиолетовый" Tag="#6A5ACD"/>
+                </ComboBox>
+
+                <Button Content="Покрасить" Height="28" Click="PaintDay_Click"/>
+            </StackPanel>
+
+            <UniformGrid Grid.Row="3" Grid.Column="0" Rows="1" >
+                <TextBlock Text="ПН" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+                <TextBlock Text="ВТ" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+                <TextBlock Text="СР" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+                <TextBlock Text="ЧТ" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+                <TextBlock Text="ПТ" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+            <TextBlock Text="СБ" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" Foreground="#800000"/>
+            <TextBlock Text="ВС" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" Foreground="#800000"/>
+            </UniformGrid>
+
+            <Border Grid.Row="4" Grid.Column="0" BorderBrush="Black" BorderThickness="2"
+                Background="#FDF6EC">
+                <UniformGrid x:Name="CalendarGrid" Rows="6" Columns="7"/>
+            </Border>
+
+            <StackPanel Grid.Row="5" Grid.Column="0" >
+                <TextBlock x:Name="SelectedDateText" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                <ListBox x:Name="TasksList" Height="150" DisplayMemberPath="Text"
+                     BorderBrush="Black" BorderThickness="1"/>
+            </StackPanel>
+
+            <Button Grid.Row="2" Grid.Column="1" Content="Создать задачу"
+                Width="130" Height="50" 
+                VerticalAlignment="Top" FontSize="14"
+                Click="CreateTask_Click"/>
+        </Grid>
+    </Page>
