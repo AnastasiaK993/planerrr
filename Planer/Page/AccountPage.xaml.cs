@@ -53,7 +53,7 @@ namespace Planer.Page
                 var dir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Avatars");
                 Directory.CreateDirectory(dir);
                 var dest = Path.Combine(dir,
-                    $"persona_{Session.CurrentPersona.IdPersona}{Path.GetExtension(_newPhotoPath)}");
+                    $"persona_{Session.CurrentPersona.IdPersona}_{DateTime.Now.Ticks}{Path.GetExtension(_newPhotoPath)}");
                 File.Copy(_newPhotoPath, dest, overwrite: true);
                 finalPhoto = dest;
             }

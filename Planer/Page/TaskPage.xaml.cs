@@ -151,7 +151,8 @@ namespace Planer.Page
             {
                 var t = (TaskItem)((CheckBox)s).Tag;
                 t.Status = !t.Status;
-                DatabaseService.UpdateTaskStatus(t.IdTask, t.Status);
+                DatabaseService.CloseTaskWithSubTasks(t.IdTask,
+                    Session.CurrentUser?.IdProfile ?? 0, t.Status);
                 LoadTasks();
             };
             Grid.SetColumn(check, 2);
@@ -226,7 +227,7 @@ namespace Planer.Page
 
             var exp = new TextBlock
             {
-                Text = "+" + st.Experience + " оп.",
+                Text = "+" + Math.Round(st.Experience) + " оп.",
                 FontSize = 11,
                 Foreground = Brushes.Gray,
                 VerticalAlignment = VerticalAlignment.Center,

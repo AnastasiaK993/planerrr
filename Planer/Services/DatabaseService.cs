@@ -272,6 +272,7 @@ namespace Planer.Services
         {
             using var conn = new SqlConnection(ConnStr);
             conn.Open();
+
             double exp = 0;
             using (var c = new SqlCommand("SELECT experience FROM SubTask WHERE IDSubtask = @id", conn))
             {
@@ -279,13 +280,18 @@ namespace Planer.Services
                 var v = c.ExecuteScalar();
                 if (v != null && v != DBNull.Value) exp = Convert.ToDouble(v);
             }
+
             using (var c = new SqlCommand("UPDATE SubTask SET status = @s WHERE IDSubtask = @id", conn))
             {
                 c.Parameters.AddWithValue("@s", status);
                 c.Parameters.AddWithValue("@id", idSubtask);
                 c.ExecuteNonQuery();
             }
-            if (status) AddExperienceToProfile(idProfile, exp);
+
+            if (status)
+                AddExperienceToProfile(idProfile, exp);    // поставили — плюс
+            else
+                AddExperienceToProfile(idProfile, -exp);   // сняли — минус
         }
 
         public static void UpdateSubTaskStatus(int idSubtask, bool status)
@@ -556,6 +562,42 @@ namespace Planer.Services
             cmd.Parameters.AddWithValue("@u", username);
             cmd.Parameters.AddWithValue("@id", idProfile);
             cmd.ExecuteNonQuery();
+        }
+        public static void CloseTaskWithSubTasks(int idTask, int idProfile, bool close)
+        {
+            using var conn = new SqlConnection(ConnStr);
+            conn.Open();
+
+            double exp = 0;
+            using (var c = new SqlCommand(
+                close
+                    ? "SELECT ISNULL(SUM(experience), 0) FROM SubTask WHERE IDTask = @t AND (status = 0 OR status IS NULL)"
+                    : "SELECT ISNULL(SUM(experience), 0) FROM SubTask WHERE IDTask = @t AND status = 1",
+                conn))
+            {
+                c.Parameters.AddWithValue("@t", idTask);
+                var v = c.ExecuteScalar();
+                if (v != null && v != DBNull.Value) exp = Convert.ToDouble(v);
+            }
+
+            using (var c = new SqlCommand(
+                "UPDATE TaskItem SET status = @s WHERE IDTask = @id", conn))
+            {
+                c.Parameters.AddWithValue("@s", close);
+                c.Parameters.AddWithValue("@id", idTask);
+                c.ExecuteNonQuery();
+            }
+
+            using (var c = new SqlCommand(
+                "UPDATE SubTask SET status = @s WHERE IDTask = @id", conn))
+            {
+                c.Parameters.AddWithValue("@s", close);
+                c.Parameters.AddWithValue("@id", idTask);
+                c.ExecuteNonQuery();
+            }
+
+            if (exp > 0)
+                AddExperienceToProfile(idProfile, close ? exp : -exp);
         }
     }
 }

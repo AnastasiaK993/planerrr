@@ -17,6 +17,7 @@ namespace Planer.Page
 
             if (Session.EditTarget != null)
             {
+                SaveButton.Content = "Изменить";
                 var t = Session.EditTarget;
                 TextBox.Text = t.Text;
                 StartDate.SelectedDate = t.StartDate;
@@ -24,10 +25,7 @@ namespace Planer.Page
             }
         }
 
-        private void AddTask_Click(object sender, RoutedEventArgs e)
-        {
-            NavigationService?.Navigate(new TaskCreatePage());
-        }
+       
 
         private void Save_Click(object sender, RoutedEventArgs e)
         {
@@ -43,7 +41,7 @@ namespace Planer.Page
             if (Session.EditTarget != null)
             {
               
-                    SaveButton.Content = "Изменить";
+                    
                 DatabaseService.UpdateTarget(Session.EditTarget.IdTarget,
                     TextBox.Text, StartDate.SelectedDate.Value, EndDate.SelectedDate.Value);
                 Session.EditTarget = null;
@@ -55,15 +53,6 @@ namespace Planer.Page
             int idTarget = DatabaseService.AddTarget(
                 TextBox.Text, StartDate.SelectedDate.Value, EndDate.SelectedDate.Value, idProfile);
 
-            foreach (var t in _tasks)
-            {
-                int idTask = DatabaseService.AddTask( t.Text, t.StartDate, t.EndDate, idTarget, idProfile, t.IdPriority);
-
-                foreach (var s in t.SubTasks)
-                    DatabaseService.AddSubTask(s.Text, s.StartDate, s.EndDate, idTask, 0);
-
-                DatabaseService.RecalculateTaskExperience(idTask);
-            }
 
             NavigationService?.Navigate(new TargetPage());
         }

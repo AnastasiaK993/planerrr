@@ -21,9 +21,7 @@
             <TextBlock Text="Дата окончания"/>
             <DatePicker x:Name="EndDate" />
 
-            <TextBlock Text="Задачи"/>
-            <Button Content="+ Добавить задачу" Margin="0,10,0,10" Click="AddTask_Click"/>
-            <StackPanel x:Name="TasksPanel"/>
+            
 
             <Button  x:Name="SaveButton" Content="Создать" Height="40" Margin="0,15,0,0" Click="Save_Click"/>
             <Button Content="Назад" Height="35" Margin="0,5,0,0" Click="Back_Click"/>

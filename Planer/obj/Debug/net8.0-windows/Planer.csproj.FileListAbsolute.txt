@@ -114,3 +114,4 @@ C:\Users\Anastasia\Desktop\учеба\4 курс\Planer\Planer\obj\Debug\net8.0-
 C:\Users\Anastasia\Desktop\учеба\4 курс\Planer\Planer\obj\Debug\net8.0-windows\Planer.pdb
 C:\Users\Anastasia\Desktop\учеба\4 курс\Planer\Planer\obj\Debug\net8.0-windows\Planer.genruntimeconfig.cache
 C:\Users\Anastasia\Desktop\учеба\4 курс\Planer\Planer\obj\Debug\net8.0-windows\ref\Planer.dll
+C:\Users\Anastasia\Desktop\учеба\4 курс\Planer\Planer\obj\Debug\net8.0-windows\Planer.sourcelink.json

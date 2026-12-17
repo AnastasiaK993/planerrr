@@ -29,6 +29,7 @@ namespace Planer.Page
 
             if (Session.EditTask != null)
             {
+                SaveButton.Content = "Изменить";
                 var t = Session.EditTask;
                 TextBox.Text = t.Text;
                 StartDate.SelectedDate = t.StartDate;
@@ -82,7 +83,6 @@ namespace Planer.Page
 
             if (Session.EditTask != null)
             {
-                SaveButton.Content = "Изменить";
                 DatabaseService.UpdateTask(Session.EditTask.IdTask,
                     TextBox.Text, StartDate.SelectedDate.Value, EndDate.SelectedDate.Value,
                     target?.IdTarget ?? 0, priority?.IdPriority ?? 1);
