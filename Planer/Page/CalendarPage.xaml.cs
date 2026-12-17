@@ -137,20 +137,21 @@ namespace Planer.Page
 
         private void PaintDay_Click(object sender, RoutedEventArgs e)
         {
-            if (Session.CurrentUser == null) return;
-            if (TargetCombo.SelectedItem is not Target t) return;
-            if (ColorCombo.SelectedItem is not ComboBoxItem ci) return;
+            if (Session.CurrentUser == null)
+                return;
+            if (TargetCombo.SelectedItem == null)
+                return;
+            if (ColorCombo.SelectedItem == null) 
+                return;
 
-            string color = ci.Tag?.ToString() ?? "";
+            Target t = (Target)TargetCombo.SelectedItem;
+            ComboBoxItem ci = (ComboBoxItem)ColorCombo.SelectedItem;
+            string color = ci.Tag == null ? "" : ci.Tag.ToString();
 
-            if (string.IsNullOrEmpty(color))
-            {
+            if (color == "")
                 DatabaseService.RemoveTargetDayColor(t.IdTarget, _selectedDate);
-            }
             else
-            {
                 DatabaseService.SetTargetDayColor(t.IdTarget, _selectedDate, color);
-            }
 
             _dayColors = DatabaseService.GetDayColors(Session.CurrentUser.IdProfile);
             DrawCalendar();

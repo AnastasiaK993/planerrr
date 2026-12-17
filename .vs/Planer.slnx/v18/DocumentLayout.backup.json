@@ -66,8 +66,8 @@
               "Title": "TargetPage.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\TargetPage.xaml",
               "RelativeDocumentMoniker": "Planer\\Page\\TargetPage.xaml",
-              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\TargetPage.xaml*",
-              "RelativeToolTip": "Planer\\Page\\TargetPage.xaml*",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\TargetPage.xaml",
+              "RelativeToolTip": "Planer\\Page\\TargetPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:47:12.013Z",
               "EditorCaption": "",
@@ -83,7 +83,6 @@
               "RelativeToolTip": "Planer\\Page\\TaskPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:47:07.857Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -96,7 +95,6 @@
               "RelativeToolTip": "Planer\\Page\\CalendarPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:46:41.614Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -109,7 +107,6 @@
               "RelativeToolTip": "Planer\\Page\\HistoryPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:46:38.996Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -122,7 +119,6 @@
               "RelativeToolTip": "Planer\\Page\\LoginPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:46:38.144Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -135,7 +131,6 @@
               "RelativeToolTip": "Planer\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:43:02.479Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -149,7 +144,6 @@
               "ViewState": "AgIAAEECAAAAAAAAAAAUwDkCAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T18:38:55.763Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -162,7 +156,6 @@
               "RelativeToolTip": "Planer\\Page\\PersonaPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:35:45.697Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -176,7 +169,6 @@
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T18:16:51.617Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -189,7 +181,6 @@
               "RelativeToolTip": "Planer\\Page\\TargetCreatePage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T03:26:27.716Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -203,7 +194,6 @@
               "ViewState": "AgIAABEAAAAAAAAAAAAxwDYAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T02:34:40.942Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {

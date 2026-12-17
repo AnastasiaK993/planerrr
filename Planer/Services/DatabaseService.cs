@@ -289,9 +289,9 @@ namespace Planer.Services
             }
 
             if (status)
-                AddExperienceToProfile(idProfile, exp);    // поставили — плюс
+                AddExperienceToProfile(idProfile, exp);   
             else
-                AddExperienceToProfile(idProfile, -exp);   // сняли — минус
+                AddExperienceToProfile(idProfile, -exp);  
         }
 
         public static void UpdateSubTaskStatus(int idSubtask, bool status)

@@ -36,9 +36,7 @@ namespace Planer.Page
             if (user == null) { Msg.Text = "Неверный логин или пароль"; return; }
 
             Session.CurrentUser = user;
-            Session.CurrentPersona = user.IdPersona is int pid
-                ? DatabaseService.GetPersona(pid)
-                : null;
+            Session.CurrentPersona = user.IdPersona is int pid ? DatabaseService.GetPersona(pid): null;
 
             if (Window.GetWindow(this) is MainWindow mw)
                 mw.ShowAfterLogin();
@@ -47,15 +45,13 @@ namespace Planer.Page
         private void Register_Click(object sender, RoutedEventArgs e)
         {
             var login = LoginBox.Text.Trim();
-
-            if (string.IsNullOrWhiteSpace(login)) { Msg.Text = "Введи логин"; return; }
-
+            if (string.IsNullOrWhiteSpace(login)) 
+            { Msg.Text = "Введи логин"; return; }
             if (DatabaseService.UserExists(login))
             {
                 Msg.Text = "Такой логин уже занят";
                 return;
             }
-
             DatabaseService.Register(login, PassBox.Password);
             Msg.Text = "Аккаунт создан";
             Login_Click(Login, new RoutedEventArgs());

@@ -3,24 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\targetpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\targetpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\taskpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\taskpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\calendarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\calendarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\calendarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\calendarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\taskpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\taskpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\targetpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\page\\targetpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\personapage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -29,10 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|solutionrelative:planer\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC227F75-4C39-B8D9-F586-1CCA4BF757B2}|Planer\\Planer.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\planer\\planer\\page\\targetcreatepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -63,6 +75,52 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CalendarPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\CalendarPage.xaml.cs",
+              "RelativeDocumentMoniker": "Planer\\Page\\CalendarPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\CalendarPage.xaml.cs",
+              "RelativeToolTip": "Planer\\Page\\CalendarPage.xaml.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAwwI8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:26:13.102Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HistoryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\HistoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "Planer\\Page\\HistoryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\HistoryPage.xaml.cs",
+              "RelativeToolTip": "Planer\\Page\\HistoryPage.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:25:52.63Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Planer\\Page\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Planer\\Page\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:18:23.355Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "TargetPage.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\TargetPage.xaml",
               "RelativeDocumentMoniker": "Planer\\Page\\TargetPage.xaml",
@@ -75,7 +133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "TaskPage.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\TaskPage.xaml",
               "RelativeDocumentMoniker": "Planer\\Page\\TaskPage.xaml",
@@ -88,7 +146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "CalendarPage.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\CalendarPage.xaml",
               "RelativeDocumentMoniker": "Planer\\Page\\CalendarPage.xaml",
@@ -114,7 +172,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "LoginPage.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\LoginPage.xaml",
               "RelativeDocumentMoniker": "Planer\\Page\\LoginPage.xaml",
@@ -127,7 +185,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Planer\\MainWindow.xaml",
@@ -135,18 +193,17 @@
               "RelativeToolTip": "Planer\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:43:02.479Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "DatabaseService.cs",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Services\\DatabaseService.cs",
               "RelativeDocumentMoniker": "Planer\\Services\\DatabaseService.cs",
               "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Services\\DatabaseService.cs",
               "RelativeToolTip": "Planer\\Services\\DatabaseService.cs",
-              "ViewState": "AgIAAEECAAAAAAAAAAAUwDkCAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAMMBAAAAAAAAAAAcwCUBAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T18:38:55.763Z",
               "EditorCaption": "",
@@ -154,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "PersonaPage.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\PersonaPage.xaml",
               "RelativeDocumentMoniker": "Planer\\Page\\PersonaPage.xaml",
@@ -162,12 +219,11 @@
               "RelativeToolTip": "Planer\\Page\\PersonaPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T18:35:45.697Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "TargetCreatePage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\TargetCreatePage.xaml.cs",
               "RelativeDocumentMoniker": "Planer\\Page\\TargetCreatePage.xaml.cs",
@@ -176,12 +232,11 @@
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T18:16:51.617Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "TargetCreatePage.xaml",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Page\\TargetCreatePage.xaml",
               "RelativeDocumentMoniker": "Planer\\Page\\TargetCreatePage.xaml",
@@ -189,12 +244,11 @@
               "RelativeToolTip": "Planer\\Page\\TargetCreatePage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-17T03:26:27.716Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "Planer\\MainWindow.xaml.cs",
@@ -203,12 +257,11 @@
               "ViewState": "AgIAABEAAAAAAAAAAAAxwDYAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T02:34:40.942Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "Session.cs",
               "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\Planer\\Planer\\Services\\Session.cs",
               "RelativeDocumentMoniker": "Planer\\Services\\Session.cs",
