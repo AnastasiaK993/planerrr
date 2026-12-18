@@ -144,9 +144,9 @@ namespace Planer.Page
             if (ColorCombo.SelectedItem == null) 
                 return;
 
-            Target t = (Target)TargetCombo.SelectedItem;
-            ComboBoxItem ci = (ComboBoxItem)ColorCombo.SelectedItem;
-            string color = ci.Tag == null ? "" : ci.Tag.ToString();
+            var t = (Target)TargetCombo.SelectedItem;
+            var color = ColorCombo.SelectedValue as string ?? "";
+
 
             if (color == "")
                 DatabaseService.RemoveTargetDayColor(t.IdTarget, _selectedDate);

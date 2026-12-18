@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Planer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec1ebaa747cd885cfacf51a151bd791126e50516")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f643f5f909481e46f56b450ae35a05880f89bb2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Planer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Planer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

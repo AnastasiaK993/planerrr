@@ -85,7 +85,7 @@ namespace Planer.Page {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Planer;V1.0.0.0;component/page/targetpage.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Planer;component/page/targetpage.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Page\TargetPage.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

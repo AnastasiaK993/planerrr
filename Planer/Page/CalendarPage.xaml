@@ -37,7 +37,7 @@
                       DisplayMemberPath="Text"/>
 
                 <TextBlock Text="Цвет:" VerticalAlignment="Center"/>
-                <ComboBox x:Name="ColorCombo" Width="110" Margin="5,0,10,0" SelectionChanged="ColorCombo_SelectionChanged">
+            <ComboBox x:Name="ColorCombo" SelectedValuePath="Tag" Width="110" Margin="5,0,10,0" >
                 <ComboBoxItem Content="Без цвета" Tag=""/>
                 <ComboBoxItem Content="Красный" Tag="#800000"/>
                 <ComboBoxItem Content="Оранжевый" Tag="#F4A460"/>
@@ -46,8 +46,9 @@
                 <ComboBoxItem Content="Голубой" Tag="#008B8B"/>
                 <ComboBoxItem Content="Фиолетовый" Tag="#6A5ACD"/>
                 </ComboBox>
+           
 
-                <Button Content="Покрасить" Height="28" Click="PaintDay_Click"/>
+            <Button Content="Покрасить" Height="28" Click="PaintDay_Click"/>
             </StackPanel>
 
             <UniformGrid Grid.Row="3" Grid.Column="0" Rows="1" >
@@ -61,7 +62,7 @@
             </UniformGrid>
 
             <Border Grid.Row="4" Grid.Column="0" BorderBrush="Black" BorderThickness="2"
-                Background="#FDF6EC">
+                >
                 <UniformGrid x:Name="CalendarGrid" Rows="6" Columns="7"/>
             </Border>
 
